@@ -1,23 +1,23 @@
 class Sauva < Formula
   desc "Terminal Unicode Explorer"
   homepage "https://github.com/lusingander/sauva"
-  version "0.8.0"
+  version "0.9.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lusingander/sauva/releases/download/v0.8.0/sauva-0.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ffbd8ac781c3cf2a59cc3d14227ccae922810aad9734cf5f3c30613ee864da8a"
+      url "https://github.com/lusingander/sauva/releases/download/v0.9.0/sauva-0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "2e5edc5bc41eb89f52847e0f93221aa1142c7e4029ec0c03d703759c6cfae08e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/lusingander/sauva/releases/download/v0.8.0/sauva-0.8.0-x86_64-apple-darwin.tar.gz"
-      sha256 "3588fce1dd844b644c452548ed8e9c003963139af5dfe04e0a2f67bb21c05a96"
+      url "https://github.com/lusingander/sauva/releases/download/v0.9.0/sauva-0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "481c890a319867c4e92e7c9c6d1942fe1682030a8aa8589884fe180e1602d5fc"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/lusingander/sauva/releases/download/v0.8.0/sauva-0.8.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7d2bb8bcb472a90dd8692d179e14fc82a1a0e3010b9304ba16ae2066c7149277"
+      url "https://github.com/lusingander/sauva/releases/download/v0.9.0/sauva-0.9.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8d75f499fdcf8c7f7e6f48b68285b59000a8154ec1c2ae4ea31172c7dbd22466"
     end
   end
 
